@@ -10,7 +10,7 @@
 
 ### 任务 Issue 的标题与正文
 
-每项工作在**小组 Pi 仓库**新建一条 Issue。标题用 `实践课7：[任务] 具体工作`，例如 `实践课7：[任务] 实现会话消息统计命令`。下例中的 `#12` 是本组在实践 06 创建的需求 Issue 编号，填写时换成本组实际编号。
+在**小组 Pi 仓库**按独立任务建 Issue。同一任务只建一条，后续修改代码、补充测试或回应评审，都在原任务 Issue 或关联 PR 中更新。组员可以认领已有任务，或按小组分工创建任务。标题用 `实践课7：[任务] 具体工作`，例如 `实践课7：[任务] 实现会话消息统计命令`。下例中的 `#12` 是本组在实践 06 创建的需求 Issue 编号，填写时换成本组实际编号。
 
 ```markdown
 ## 关联需求
@@ -37,17 +37,18 @@
 
 ## 作业提交
 
-由组长在**实践 06 已创建的需求 Issue** 正文末尾补充以下内容，课程以小组为单位验收。
+每位组员用自己的 GitHub 账号，在[课程作业仓库](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues)提交一条 Issue。标题用 `实践课7：Pi Agent小组协作开发 [姓名拼音]`，例如 `实践课7：Pi Agent小组协作开发 [ZhangSan]`。每人提交一次，后续补充材料时编辑原 Issue。
 
 ```markdown
-## 实践课7：小组协作开发记录
-
-- Project 看板：[看板名称](看板链接)
-- 任务 Issue：#13、#14、#15
-- 关键 PR：#16、#17
+- 组号：第 XX 组
+- 小组 Project 看板：填写链接
+- 实践 06 的小组需求 Issue：填写链接
+- 我负责的任务 Issue：填写链接
+- 我的贡献：简述完成的工作和结果
+- 贡献证据：附本人提交的 PR、评审评论或测试记录链接
 ```
 
-将示例编号换成本组的实际编号。教师通过原始记录检查任务分派、状态变化、运行证据和交叉评审。个人仓库可同步本人的工作说明、关键提交或 PR 链接，便于日后展示。
+小组成员可以引用同一个看板和需求 Issue。贡献说明和证据填写本人实际完成的工作。在课程仓库提交时，请粘贴小组仓库中 Issue、PR 等记录的完整链接。个人也可以把参与记录同步到自己的仓库，便于日后展示。
 
 - [GitHub Projects 快速入门](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)
 - [关联 Pull Request 与 Issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)

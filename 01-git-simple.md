@@ -152,39 +152,39 @@ cat members/alice/README.md
 下表是登记与公示的**待填模板**，`—` 表示尚未收到或尚未核验，不代表零分。
 ### 第一层：小组与章节仓库
 
-| 组号 | 当前组织地址（待核时以 00-group 为准） | 本次章节仓库 URL | 小组分（15） |
-| ---: | --- | --- | :---: |
-| 1 | [https://gitee.com/pinhaodui](https://gitee.com/pinhaodui) | 待登记 | — |
-| 2 | 待更正（现登记为个人账号） | 待登记 | — |
-| 3 | [https://gitee.com/sad-open-sourse-learing](https://gitee.com/sad-open-sourse-learing) | 待登记 | — |
-| 4 | [https://github.com/wzryqidong-2026](https://github.com/wzryqidong-2026) | 待登记 | — |
-| 5 | 待更正（现登记为个人账号） | 待登记 | — |
-| 6 | 待更正（现登记为个人账号） | 待登记 | — |
-| 7 | [https://github.com/SAD-OpenLab](https://github.com/SAD-OpenLab) | 待登记 | — |
-| 8 | 待更正（现登记为个人账号） | 待登记 | — |
-| 9 | [https://github.com/tri-queens-code-lab](https://github.com/tri-queens-code-lab) |[https://github.com/tri-queens-code-lab/group9-chapter3](https://github.com/tri-queens-code-lab/group9-chapter3) | 15 | 
-| 10 | [https://github.com/aaa-course-project](https://github.com/aaa-course-project) | 待登记 | — |
-| 11 | 待更正（现登记为个人账号） | 待登记 | — |
-| 12 | [https://github.com/softh-dev](https://github.com/softh-dev) | [https://github.com/softh-dev/group-chapter3](https://github.com/softh-dev/group-chapter3) |15 |
-| 13 | [https://github.com/Wolf-F4](https://github.com/Wolf-F4) | 待登记 | — |
-| 14 | 待更正（现登记为个人账号） | 待登记 | — |
-| 15 | [https://github.com/fishplasma](https://github.com/fishplasma) | [https://github.com/fishplasma/git-simple](https://github.com/fishplasma/git-simple) | 15|
-| 16 | [https://github.com/Learning-Rate-LR](https://github.com/Learning-Rate-LR) | 待登记 | — |
-| 17 | [https://github.com/System-Analysis-Homework](https://github.com/System-Analysis-Homework) | 待登记 | — |
-| 18 | [https://github.com/Team-Kawhi](https://github.com/Team-Kawhi) | 待登记 | — |
-| 19 | [https://github.com/star091221](https://github.com/star091221) | 待登记 | — |
-| 20 | [https://github.com/shizishizi111](https://github.com/shizishizi111) | 待登记 | — |
-| 21 | [https://github.com/s-y-s-temdesign](https://github.com/s-y-s-temdesign) | 待登记 | — |
-| 22 | 待更正（现登记为个人账号） | 待登记 | — |
-| 23 | [https://github.com/liushuchang1](https://github.com/liushuchang1) | 待登记 | — |
-| 24 | [https://github.com/superheror](https://github.com/superheror) | 待登记 | — |
-| 25 | [https://github.com/MangDui](https://github.com/MangDui) | [https://github.com/MangDui/01-git-simple](https://github.com/MangDui/01-git-simple) | 15 |
-| 26 | [https://github.com/WeLikeVibeCoding](https://github.com/WeLikeVibeCoding) | [https://github.com/WeLikeVibeCoding/git-simple](https://github.com/WeLikeVibeCoding/git-simple) | 15 |
-| 27 | 待更正（现登记为个人账号） | 待登记 | — |
-| 28 | [https://github.com/OpenSourceLearning2](https://github.com/OpenSourceLearning2) | 待登记 | — |
-| 99 | [https://github.com/OpenSourceLearning2](https://github.com/hunnuOpenSourceSoftware2026) | [https://github.com/hunnuOpenSourceSoftware2026/git-simple](https://github.com/hunnuOpenSourceSoftware2026/git-simple) | 15 |
+仓库准备按 5 分核验，条件为本组 Organization 下的本次章节仓库公开可访问。合并后同步按个人核验。原表按 15 分记录的历史小组成绩照录。
 
-
+| 组号 | 当前组织地址（以 00-group 为准） | 本次章节仓库 URL | 作业 Issue | 仓库准备（5） | 原小组分（15） |
+| ---: | --- | --- | --- | :---: | :---: |
+| 1 | [gitee.com/pinhaodui](https://gitee.com/pinhaodui) | [gitee.com/pinhaodui/git-simple](https://gitee.com/pinhaodui/git-simple) | [#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49) |  |  |
+| 2 | [github.com/chencai11](https://github.com/chencai11) | [github.com/chencai11/chapter3](https://github.com/chencai11/chapter3) | [#21](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/21) | 5 |  |
+| 3 | [gitee.com/sad-open-sourse-learing](https://gitee.com/sad-open-sourse-learing) | [github.com/SAD-OpenStudy/chapter3](https://github.com/SAD-OpenStudy/chapter3) | [#58](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/58) | 5 |  |
+| 4 | [github.com/wzryqidong666](https://github.com/wzryqidong666) | [github.com/wzryqidong666/git-team-homework](https://github.com/wzryqidong666/git-team-homework) | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50) | 5 |  |
+| 5 | [github.com/applerere](https://github.com/applerere) | [github.com/applerere/git-simple](https://github.com/applerere/git-simple) | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)、[#59](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/59) | 5 |  |
+| 6 | [github.com/astudytissue](https://github.com/astudytissue) | [github.com/astudytissue/git-simple](https://github.com/astudytissue/git-simple) | [#48](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/48) | 5 |  |
+| 7 | [github.com/SAD-OpenLab/](https://github.com/SAD-OpenLab/) | [github.com/SAD-OpenLab/01-git-simple](https://github.com/SAD-OpenLab/01-git-simple) | [#19](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/19) | 5 |  |
+| 8 | [github.com/sys-analysis-design-team](https://github.com/sys-analysis-design-team) | [github.com/sys-analysis-design-team/git-simple](https://github.com/sys-analysis-design-team/git-simple) | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60) | 5 |  |
+| 9 | [github.com/tri-queens-code-lab/open-source-software-construction](https://github.com/tri-queens-code-lab/open-source-software-construction) | [https://github.com/tri-queens-code-lab/group9-chapter3](https://github.com/tri-queens-code-lab/group9-chapter3) | [#3](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/3) |  | 15 |
+| 10 | [github.com/aaa-course-project](https://github.com/aaa-course-project) | [github.com/aaa-course-project/git-simple](https://github.com/aaa-course-project/git-simple) | [#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57) | 5 |  |
+| 11 | [github.com/Systemteam-alwayswin](https://github.com/Systemteam-alwayswin) | [github.com/Systemteam-alwayswin/git-simple](https://github.com/Systemteam-alwayswin/git-simple) | [#47](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/47) | 5 |  |
+| 12 | [github.com/softh-dev/](https://github.com/softh-dev/) | [https://github.com/softh-dev/group-chapter3](https://github.com/softh-dev/group-chapter3) | [#45](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/45)、[#17](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/17) |  | 15 |
+| 13 | [github.com/organizations/Wolf-F4](https://github.com/organizations/Wolf-F4) | [github.com/Wolf-F4/group13-chapter3](https://github.com/Wolf-F4/group13-chapter3) | [#43](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/43) | 5 |  |
+| 14 | [github.com/open-source-slackers](https://github.com/open-source-slackers) | [github.com/open-source-slackers/git-simple](https://github.com/open-source-slackers/git-simple) | [#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16) | 5 |  |
+| 15 | [github.com/fishplasma](https://github.com/fishplasma) | [https://github.com/fishplasma/git-simple](https://github.com/fishplasma/git-simple) | [#18](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/18) |  | 15 |
+| 16 | [github.com/Learning-Rate-LR](https://github.com/Learning-Rate-LR) | [github.com/Learning-Rate-LR/01-git-submit](https://github.com/Learning-Rate-LR/01-git-submit) | [#26](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/26) | 5 |  |
+| 17 | [github.com/System-Analysis-Homework](https://github.com/System-Analysis-Homework) | [github.com/System-Analysis-Homework/git-simple](https://github.com/System-Analysis-Homework/git-simple) | [#54](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/54) | 5 |  |
+| 18 | [github.com/Team-Kawhi](https://github.com/Team-Kawhi) | [github.com/Team-Kawhi/git-simple](https://github.com/Team-Kawhi/git-simple) | [#56](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/56) | 5 |  |
+| 19 | [github.com/star091221](https://github.com/star091221) | [github.com/star091221/git-simple](https://github.com/star091221/git-simple) | [#52](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/52) | 5 |  |
+| 20 | [github.com/shizishizi111](https://github.com/shizishizi111) | [github.com/shizishizi111/git-simple](https://github.com/shizishizi111/git-simple) | [#53](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/53) | 5 |  |
+| 21 | [github.com/nai-lon-g](https://github.com/nai-lon-g) | [github.com/nai-lon-g/git-simple](https://github.com/nai-lon-g/git-simple) | [#61](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/61) | 5 |  |
+| 22 | [github.com/hunnuOpenSourceSoftware2026Group001](https://github.com/hunnuOpenSourceSoftware2026Group001) | [github.com/hunnuOpenSourceSoftware2026Group001/chapter3](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3) | [#29](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/29) | 5 |  |
+| 23 | [github.com/liushuchang1](https://github.com/liushuchang1) | [github.com/liushuchang1/git-simple](https://github.com/liushuchang1/git-simple) | [#30](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/30) | 5 |  |
+| 24 | [github.com/superheror](https://github.com/superheror) | [github.com/superheror/group24-chapter3](https://github.com/superheror/group24-chapter3) | [#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46) | 5 |  |
+| 25 | [github.com/MangDui](https://github.com/MangDui) | [https://github.com/MangDui/01-git-simple](https://github.com/MangDui/01-git-simple) | [#15](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/15) |  | 15 |
+| 26 | [github.com/WeLikeVibeCoding](https://github.com/WeLikeVibeCoding) | [https://github.com/WeLikeVibeCoding/git-simple](https://github.com/WeLikeVibeCoding/git-simple) | [#55](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/55) |  | 15 |
+| 27 | [github.com/RoxyOS-i](https://github.com/RoxyOS-i) | [github.com/RoxyOS-i/System-Analysis](https://github.com/RoxyOS-i/System-Analysis) | [#312](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/312) | 5 |  |
+| 28 | [github.com/SoftwareGrp28](https://github.com/SoftwareGrp28) | [github.com/SoftwareGrp28/git-simple](https://github.com/SoftwareGrp28/git-simple) | [#51](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/51) | 5 |  |
+| 99 | [github.com/hunnuOpenSourceSoftware2026](https://github.com/hunnuOpenSourceSoftware2026) | [https://github.com/hunnuOpenSourceSoftware2026/git-simple](https://github.com/hunnuOpenSourceSoftware2026/git-simple) | [#2](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/2) |  | 15 |
 
 ### 第二层：个人提交与评分
 
@@ -192,6 +192,10 @@ cat members/alice/README.md
 
 | 组号 | 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
 | ---: | --- | --- | --- | --- |
+| 1 | 刘文嘉 |  | [#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)（待审核） |  |
+| 1 | 王子端 |  | [#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)（待审核） |  |
+| 1 | 刘莹 |  | [#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)（待审核） |  |
+| 1 | 刘浩霖 |  | [#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)（待审核） |  |
 | 2 | 陈光彩 | [chencai170](https://github.com/chencai170) | [PR #2](https://github.com/chencai11/chapter3/pull/2) | 73：−3 未保留学习笔记标题；−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 2 | 夏添来 | [VersyF](https://github.com/VersyF) | [PR #3](https://github.com/chencai11/chapter3/pull/3) | 57：−10 指定路径不符（实际 members/Versy/README.md）；−3 未保留学习笔记标题；−3 git commit 的答案未交代保存到本地版本库；−5 分支要求不符（homework/Versy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
 | 2 | 祝彬涵 | [ak4399-ctrl](https://github.com/ak4399-ctrl) | [PR #4](https://github.com/chencai11/chapter3/pull/4) | 78：−3 未保留学习笔记标题；−4 未见另一位同学留下可见审核 |
@@ -202,6 +206,14 @@ cat members/alice/README.md
 | 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 60：−10 指定路径不符（实际 members/yuquan/README.md）；−5 分支要求不符（homework/yuquan → main，源仓库非本组仓库）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文为空；−4 未见另一位同学留下可见审核 |
 | 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 71：−3 未保留学习笔记标题；−8 第 4 问未比较 commit 与 push；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
 | 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 64：−10 指定路径不符（实际 members/lzr-xsy/notes.md）；−3 未保留学习笔记标题；−8 未回答 commit 与 push 的区别 |
+| 4 | 黄文佐 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
+| 4 | 李佳妮 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
+| 4 | 王铭伟 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
+| 5 | 王晨 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
+| 5 | 潘雷 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
+| 5 | 卢攀 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
+| 5 | 唐羽 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
+| 5 | 杨博文 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
 | 6 | 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 82：−3 未保留学习笔记标题 |
 | 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 80：−5 分支要求不符（homework/zj818136-2 → main） |
 | 6 | 刘子喻 | [Liuziyu0714](https://github.com/Liuziyu0714) | [PR #2](https://github.com/astudytissue/git-simple/pull/2) | 85 |
@@ -210,6 +222,9 @@ cat members/alice/README.md
 | 7 | 曹洁 | [OdeurCuivre](https://github.com/OdeurCuivre) | [PR #4](https://github.com/SAD-OpenLab/01-git-simple/pull/4) | 85 |
 | 7 | 谌思雨 | [siyu2026](https://github.com/siyu2026) | [PR #2](https://github.com/SAD-OpenLab/01-git-simple/pull/2) | 85 |
 | 7 | 梁誉允 | [pigsy123](https://github.com/pigsy123) | [PR #3](https://github.com/SAD-OpenLab/01-git-simple/pull/3) | 85 |
+| 8 | 袁晨昕 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
+| 8 | 刘嘉 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
+| 8 | 罗奕峰 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
 | 9 | 苏可 | [sophiasu051119-glitch](https://github.com/sophiasu051119-glitch) | [PR #1](https://github.com/tri-queens-code-lab/group9-chapter3/pull/1) | 85 |
 | 9 | 胡嘉豪 | [HNNU-OD](https://github.com/HNNU-OD) | [首次 PR #2](https://github.com/tri-queens-code-lab/group9-chapter3/pull/2) / [修订 PR #4](https://github.com/tri-queens-code-lab/group9-chapter3/pull/4) | 85 |
 | 9 | 谭灿英 | [ttt587](https://github.com/ttt587) | [PR #3](https://github.com/tri-queens-code-lab/group9-chapter3/pull/3) | 85 |
@@ -217,6 +232,7 @@ cat members/alice/README.md
 | 10 | 陈励 | [15873669723](https://github.com/15873669723) | [PR #2](https://github.com/aaa-course-project/git-simple/pull/2) | 85 |
 | 10 | 曾志强 | [Alice-Lynn](https://github.com/Alice-Lynn) | [PR #3](https://github.com/aaa-course-project/git-simple/pull/3) | 85 |
 | 10 | 杨斯惠 | [Yes-ysh](https://github.com/Yes-ysh) | [PR #4](https://github.com/aaa-course-project/git-simple/pull/4) | 85 |
+| 10 | 刘畅 |  | [#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)（待审核） |  |
 | 11 | 魏美城 | [macy1124](https://github.com/macy1124) | [PR #3](https://github.com/Systemteam-alwayswin/git-simple/pull/3) | 76：−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 11 | 周恬恬 | [zhoutiantian616](https://github.com/zhoutiantian616) | [PR #2](https://github.com/Systemteam-alwayswin/git-simple/pull/2) | 76：−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 11 | 王婧 | [keyser66](https://github.com/keyser66) | [PR #1](https://github.com/Systemteam-alwayswin/git-simple/pull/1) | 63：−10 指定路径不符（实际 members/keyser/README.md）；−5 分支要求不符（homework/keyser → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
@@ -230,6 +246,8 @@ cat members/alice/README.md
 | 13 | 曹紫欣 | [czx666859](https://github.com/czx666859) | [PR #4](https://github.com/Wolf-F4/group13-chapter3/pull/4) | 69：−10 指定路径不符（实际 homework/czx666859/README.md）；−3 未保留学习笔记标题；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
 | 14 | 李韵怡 | [7uuu-uuu](https://github.com/7uuu-uuu) | [PR #2](https://github.com/open-source-slackers/git-simple/pull/2) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
 | 14 | 奉静怡 | [jyer910](https://github.com/jyer910) | [PR #1](https://github.com/open-source-slackers/git-simple/pull/1) | 81：−4 未见另一位同学留下可见审核 |
+| 14 | 谷凤頔 |  | [#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)（待审核） |  |
+| 14 | 占航溢 |  | [#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)（待审核） |  |
 | 15 | jinsilong | [Telemono](https://github.com/Telemono) | [PR #1](https://github.com/fishplasma/git-simple/pull/1) | 85 |
 | 15 | wangyuanqin | [yuan-0-meta](https://github.com/yuan-0-meta) | [PR #3](https://github.com/fishplasma/git-simple/pull/3) | 85 |
 | 15 | zouyanyi | [ZoriaYi](https://github.com/ZoriaYi) | [PR #2](https://github.com/fishplasma/git-simple/pull/2) | 85 |
@@ -250,6 +268,10 @@ cat members/alice/README.md
 | 20 | 王陈业 | [rtzsh](https://github.com/rtzsh) | [PR #2](https://github.com/shizishizi111/git-simple/pull/2) | 68：−3 未保留学习笔记标题；−5 分支要求不符（mytask → main）；−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 20 | 龚健 | [Mr-ship](https://github.com/Mr-ship) | [PR #3](https://github.com/shizishizi111/git-simple/pull/3) | 35：−3 未保留学习笔记标题；−32 内容是 status、log、pull、clone、diff 介绍，四问均未作答；−5 分支要求不符（main → main，源仓库非本组仓库）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
 | 21 | 刘洋 | [L-Y-LEARN](https://github.com/L-Y-LEARN) | [PR #1](https://github.com/nai-lon-g/git-simple/pull/1) | 78：−3 未保留学习笔记标题；−4 未见另一位同学留下可见审核 |
+| 21 | 代嘉恒 |  | 未找到个人提交 |  |
+| 21 | 潘长寿 |  | 未找到个人提交 |  |
+| 21 | 黄家聪 |  | 未找到个人提交 |  |
+| 21 | 杨唐清 |  | 未找到个人提交 |  |
 | 22 | 张涛 | [Tao-2333](https://github.com/Tao-2333) | [PR #1](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/1) | 79：−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 22 | 张玟涛 | [lyriraymond2369-a11y](https://github.com/lyriraymond2369-a11y) | [PR #2](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/2) | 60：−10 指定路径不符（实际 members/wentao-2333/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homeword/wentao-2333 → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
 | 22 | 瞿凯峰 | [Li0Fong1](https://github.com/Li0Fong1) | [PR #3](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/3) | 78：−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
@@ -262,6 +284,7 @@ cat members/alice/README.md
 | 24 | 阳凌杰 | [3524967016ylj-jpg](https://github.com/3524967016ylj-jpg) | [PR #6](https://github.com/superheror/group24-chapter3/pull/6) | 57：−10 指定路径不符（实际 members/yanglingjie/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/yang → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
 | 24 | 周丽 | [zhou043](https://github.com/zhou043) | [PR #3](https://github.com/superheror/group24-chapter3/pull/3) | 67：−10 指定路径不符（实际 members/zhouli/README.md）；−5 分支要求不符（homework/zhouli → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
 | 24 | 郭夏琪 | [qiqi341](https://github.com/qiqi341) | [PR #2](https://github.com/superheror/group24-chapter3/pull/2) | 66：−10 指定路径不符（实际 members/xiaqi/README.md）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 24 | 张家尧 |  | [#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)（待审核） |  |
 | 25 | 邓鑫 | [dx0110](https://github.com/dx0110) | [PR #2](https://github.com/MangDui/01-git-simple/pull/2) | 82：正文仍保留 `alice` |
 | 25 | 李晟熙 | [LSX-item](https://github.com/LSX-item) | [PR #4](https://github.com/MangDui/01-git-simple/pull/4) | 85 |
 | 25 | 毛恩奇 | [Mao123415](https://github.com/Mao123415) | [PR #3](https://github.com/MangDui/01-git-simple/pull/3) | 82: 正文仍保留 `alice` |
@@ -271,6 +294,9 @@ cat members/alice/README.md
 | 26 | 李首冲 | [seteor-re](https://github.com/seteor-re) | [PR #3](https://github.com/WeLikeVibeCoding/git-simple/pull/3) | 85 |
 | 26 | 钟啸 | [CirnoNine9](https://github.com/CirnoNine9) | [PR #2](https://github.com/WeLikeVibeCoding/git-simple/pull/2) | 85 |
 | 27（成员待核） | zgypx228 | [zgypx228](https://github.com/zgypx228) | [PR #2](https://github.com/RoxyOS-i/System-Analysis/pull/2) | 81：−4 未见另一位同学留下可见审核 |
+| 27 | 马轩 |  | 未找到个人提交 |  |
+| 27 | 陈然 |  | 未找到个人提交 |  |
+| 27 | 郭鹏 |  | 未找到个人提交 |  |
 | 28 | 赵禹翔 | [Chrono-Sharon](https://github.com/Chrono-Sharon) | [PR #1](https://github.com/SoftwareGrp28/git-simple/pull/1) | 61：−10 指定路径不符（实际 members/Chrono-Sharno/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/Chrono-Sharno → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求 |
 | 28 | 顾翎妤 | [yuuuuoooo](https://github.com/yuuuuoooo) | [PR #2](https://github.com/SoftwareGrp28/git-simple/pull/2) | 85 |
 | 28 | 郑亦婷 | [Chuixiyue](https://github.com/Chuixiyue) | [PR #3](https://github.com/SoftwareGrp28/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |

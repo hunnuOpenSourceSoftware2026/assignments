@@ -217,3 +217,172 @@ cat members/alice/README.md
 
 
 
+
+#### 第 2 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 陈光彩 | [chencai170](https://github.com/chencai170) | [PR #2](https://github.com/chencai11/chapter3/pull/2) | 73：−3 未保留学习笔记标题；−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 夏添来 | [VersyF](https://github.com/VersyF) | [PR #3](https://github.com/chencai11/chapter3/pull/3) | 57：−10 指定路径不符（实际 members/Versy/README.md）；−3 未保留学习笔记标题；−3 git commit 的答案未交代保存到本地版本库；−5 分支要求不符（homework/Versy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+| 祝彬涵 | [ak4399-ctrl](https://github.com/ak4399-ctrl) | [PR #4](https://github.com/chencai11/chapter3/pull/4) | 78：−3 未保留学习笔记标题；−4 未见另一位同学留下可见审核 |
+
+#### 第 3 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 廖博涵 | [Ottor1](https://github.com/Ottor1) | [PR #1](https://github.com/SAD-OpenStudy/chapter3/pull/1) | 73：−3 未保留学习笔记标题；−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 58：−10 指定路径不符（实际 members/Daniel/README.md）；−5 分支要求不符（homework/Daniel → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 王栋新 | [yun12345R](https://github.com/yun12345R) | [PR #3](https://github.com/SAD-OpenStudy/chapter3/pull/3) | 75：−3 未保留学习笔记标题；−3 PR 正文为空；−4 未见另一位同学留下可见审核 |
+| 欧建 | [cv123456807](https://github.com/cv123456807) | [PR #8](https://github.com/SAD-OpenStudy/chapter3/pull/8) | 78：−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+| 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 60：−10 指定路径不符（实际 members/yuquan/README.md）；−5 分支要求不符（homework/yuquan → main，源仓库非本组仓库）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文为空；−4 未见另一位同学留下可见审核 |
+
+#### 第 4 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 71：−3 未保留学习笔记标题；−8 第 4 问未比较 commit 与 push；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 64：−10 指定路径不符（实际 members/lzr-xsy/notes.md）；−3 未保留学习笔记标题；−8 未回答 commit 与 push 的区别 |
+
+#### 第 6 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 82：−3 未保留学习笔记标题 |
+| 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 80：−5 分支要求不符（homework/zj818136-2 → main） |
+| 刘子喻 | [Liuziyu0714](https://github.com/Liuziyu0714) | [PR #2](https://github.com/astudytissue/git-simple/pull/2) | 85 |
+| 朱家豪 | [Zhu20060529](https://github.com/Zhu20060529) | [PR #6](https://github.com/astudytissue/git-simple/pull/6) | 82：−3 PR 正文未说明检查本次个人修改的请求 |
+
+#### 第 7 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 解欣玥 | [LengGuang2678](https://github.com/LengGuang2678) | [PR #1](https://github.com/SAD-OpenLab/01-git-simple/pull/1) | 80：−3 PR 正文仍有他人或示例路径；−2 由 PR 作者本人合并 |
+| 曹洁 | [OdeurCuivre](https://github.com/OdeurCuivre) | [PR #4](https://github.com/SAD-OpenLab/01-git-simple/pull/4) | 85 |
+| 谌思雨 | [siyu2026](https://github.com/siyu2026) | [PR #2](https://github.com/SAD-OpenLab/01-git-simple/pull/2) | 85 |
+| 梁誉允 | [pigsy123](https://github.com/pigsy123) | [PR #3](https://github.com/SAD-OpenLab/01-git-simple/pull/3) | 85 |
+
+#### 第 10 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 陈宇斌 | [Chenyubin-lang](https://github.com/Chenyubin-lang) | [PR #1](https://github.com/aaa-course-project/git-simple/pull/1) | 79：−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 陈励 | [15873669723](https://github.com/15873669723) | [PR #2](https://github.com/aaa-course-project/git-simple/pull/2) | 85 |
+| 曾志强 | [Alice-Lynn](https://github.com/Alice-Lynn) | [PR #3](https://github.com/aaa-course-project/git-simple/pull/3) | 85 |
+| 杨斯惠 | [Yes-ysh](https://github.com/Yes-ysh) | [PR #4](https://github.com/aaa-course-project/git-simple/pull/4) | 85 |
+
+#### 第 11 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 魏美城 | [macy1124](https://github.com/macy1124) | [PR #3](https://github.com/Systemteam-alwayswin/git-simple/pull/3) | 76：−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 周恬恬 | [zhoutiantian616](https://github.com/zhoutiantian616) | [PR #2](https://github.com/Systemteam-alwayswin/git-simple/pull/2) | 76：−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 王婧 | [keyser66](https://github.com/keyser66) | [PR #1](https://github.com/Systemteam-alwayswin/git-simple/pull/1) | 63：−10 指定路径不符（实际 members/keyser/README.md）；−5 分支要求不符（homework/keyser → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+| 魏铃峂霏 | [4everik](https://github.com/4everik) | [PR #4](https://github.com/Systemteam-alwayswin/git-simple/pull/4) | 60：−10 指定路径不符（实际 members/wltf/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/WLTF → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+
+#### 第 13 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 肖璟媛 | [lazzy123456](https://github.com/lazzy123456) | [PR #2](https://github.com/Wolf-F4/group13-chapter3/pull/2) | 61：−10 指定路径不符（实际 members/lazzy/README.md）；−5 分支要求不符（homework/lazzy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 国梓濛 | [sakgratama-collab](https://github.com/sakgratama-collab) | [PR #3](https://github.com/Wolf-F4/group13-chapter3/pull/3) | 85 |
+| 曾紫婷 | [zinnia1214](https://github.com/zinnia1214) | [PR #1](https://github.com/Wolf-F4/group13-chapter3/pull/1) | 64：−10 指定路径不符（实际 members/Zinnia/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/Zinnia → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 曹紫欣 | [czx666859](https://github.com/czx666859) | [PR #4](https://github.com/Wolf-F4/group13-chapter3/pull/4) | 69：−10 指定路径不符（实际 homework/czx666859/README.md）；−3 未保留学习笔记标题；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+
+#### 第 14 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 李韵怡 | [7uuu-uuu](https://github.com/7uuu-uuu) | [PR #2](https://github.com/open-source-slackers/git-simple/pull/2) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 奉静怡 | [jyer910](https://github.com/jyer910) | [PR #1](https://github.com/open-source-slackers/git-simple/pull/1) | 81：−4 未见另一位同学留下可见审核 |
+
+#### 第 16 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 占竞 | [Jing-Zhan](https://github.com/Jing-Zhan) | [PR #5](https://github.com/Learning-Rate-LR/01-git-submit/pull/5) | 68：−5 分支 Jing-Zhan 未按 homework/<登录名> 命名；−3 PR 标题未标明本次 Git 实验；−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 黄雨婷 | [hhyt28](https://github.com/hhyt28) | [PR #2](https://github.com/Learning-Rate-LR/01-git-submit/pull/2) | 75：−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
+| 汤佳琪 | [jiaqitang-1](https://github.com/jiaqitang-1) | [PR #3](https://github.com/Learning-Rate-LR/01-git-submit/pull/3) | 73：−5 分支要求不符（Jiaqi-Tang → main）；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
+| 陈灵湘 | [Xoyeir](https://github.com/Xoyeir) | [PR #11](https://github.com/Learning-Rate-LR/01-git-submit/pull/11) | 55：−10 指定路径不符（实际 members/Lingxiang-Chen/notes.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/Lingxiang_Chen → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+
+#### 第 17 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 张佳琦 | [Phantasy-28](https://github.com/Phantasy-28) | [PR #3](https://github.com/System-Analysis-Homework/git-simple/pull/3) | 67：−10 指定路径不符（实际 members/Phantvsy/README.md）；−5 分支要求不符（homework/Phantvsy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 冉鹏洲 | [R4NZH0U](https://github.com/R4NZH0U) | [PR #2](https://github.com/System-Analysis-Homework/git-simple/pull/2) | 85 |
+| 罗进 | [BrandonRowe-l](https://github.com/BrandonRowe-l) | [PR #1](https://github.com/System-Analysis-Homework/git-simple/pull/1) | 82：−3 PR 正文未说明检查本次个人修改的请求 |
+
+#### 第 18 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 付悰安 | [quan-gen](https://github.com/quan-gen) | [PR #1](https://github.com/Team-Kawhi/git-simple/pull/1) | 78：−3 PR 正文仍有他人或示例路径；−4 未见另一位同学留下可见审核 |
+| 李艺淼 | [its-manty](https://github.com/its-manty) | [PR #5](https://github.com/Team-Kawhi/git-simple/pull/5) | 81：−4 未见另一位同学留下可见审核 |
+| 洪嘉伟 | [kky-112](https://github.com/kky-112) | [PR #4](https://github.com/Team-Kawhi/git-simple/pull/4) | 54：−3 未保留学习笔记标题；−8 没有回答 git restore notes.md；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核；−10 PR 修改 2 个文件，超出个人单文件要求 |
+
+#### 第 19 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 周怡君 | [Yijun-Zhou6568](https://github.com/Yijun-Zhou6568) | [PR #2](https://github.com/star091221/git-simple/pull/2) | 82：−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 陈柄竹 | [cbz0211](https://github.com/cbz0211) | [PR #3](https://github.com/star091221/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |
+| 秦钰欣 | [3478415652](https://github.com/3478415652) | [PR #4](https://github.com/star091221/git-simple/pull/4) | 60：−10 指定路径不符（实际 members/qyx/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/qyx → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+
+#### 第 20 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 袁诗文 | [shizi-shizi](https://github.com/shizi-shizi) | [PR #1](https://github.com/shizishizi111/git-simple/pull/1) | 85 |
+| 王陈业 | [rtzsh](https://github.com/rtzsh) | [PR #2](https://github.com/shizishizi111/git-simple/pull/2) | 68：−3 未保留学习笔记标题；−5 分支要求不符（mytask → main）；−3 PR 正文未说明检查本次个人修改的请求；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 龚健 | [Mr-ship](https://github.com/Mr-ship) | [PR #3](https://github.com/shizishizi111/git-simple/pull/3) | 35：−3 未保留学习笔记标题；−32 内容是 status、log、pull、clone、diff 介绍，四问均未作答；−5 分支要求不符（main → main，源仓库非本组仓库）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
+
+#### 第 21 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 刘洋 | [L-Y-LEARN](https://github.com/L-Y-LEARN) | [PR #1](https://github.com/nai-lon-g/git-simple/pull/1) | 78：−3 未保留学习笔记标题；−4 未见另一位同学留下可见审核 |
+
+#### 第 22 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 张涛 | [Tao-2333](https://github.com/Tao-2333) | [PR #1](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/1) | 79：−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 张玟涛 | [lyriraymond2369-a11y](https://github.com/lyriraymond2369-a11y) | [PR #2](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/2) | 60：−10 指定路径不符（实际 members/wentao-2333/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homeword/wentao-2333 → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |
+| 瞿凯峰 | [Li0Fong1](https://github.com/Li0Fong1) | [PR #3](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/3) | 78：−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
+| 刘尚昆 | [GRAGEKUN](https://github.com/GRAGEKUN) | [PR #6](https://github.com/hunnuOpenSourceSoftware2026Group001/chapter3/pull/6) | 70：−5 分支要求不符（homework/GRAGEKUN-supplement → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文为空；−4 未见另一位同学留下可见审核 |
+
+#### 第 23 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 刘舒畅 | [shuchang3](https://github.com/shuchang3) | [PR #1](https://github.com/liushuchang1/git-simple/pull/1) | 76：−3 PR 标题未用本人登录名或未标明本次 Git 实验；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+| 肖楚惟 | [egg1000-cpu](https://github.com/egg1000-cpu) | [PR #2](https://github.com/liushuchang1/git-simple/pull/2) | 82：−3 PR 正文仍有他人或示例路径 |
+| 周姝奕 | [jully-91](https://github.com/jully-91) | [PR #6](https://github.com/liushuchang1/git-simple/pull/6) | 85 |
+| 邓珊 | [shan18374533](https://github.com/shan18374533) | [PR #4](https://github.com/liushuchang1/git-simple/pull/4) | 85 |
+| 何梦楠 | [Aglioble](https://github.com/Aglioble) | [PR #5](https://github.com/liushuchang1/git-simple/pull/5) | 67：−10 指定路径不符（实际 members/nan/README.md）；−5 分支要求不符（homework/nan → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+
+#### 第 24 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 阳凌杰 | [3524967016ylj-jpg](https://github.com/3524967016ylj-jpg) | [PR #6](https://github.com/superheror/group24-chapter3/pull/6) | 57：−10 指定路径不符（实际 members/yanglingjie/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/yang → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求；−4 未见另一位同学留下可见审核 |
+| 周丽 | [zhou043](https://github.com/zhou043) | [PR #3](https://github.com/superheror/group24-chapter3/pull/3) | 67：−10 指定路径不符（实际 members/zhouli/README.md）；−5 分支要求不符（homework/zhouli → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 郭夏琪 | [qiqi341](https://github.com/qiqi341) | [PR #2](https://github.com/superheror/group24-chapter3/pull/2) | 66：−10 指定路径不符（实际 members/xiaqi/README.md）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
+
+#### 第 27 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| zgypx228 | [zgypx228](https://github.com/zgypx228) | [PR #2](https://github.com/RoxyOS-i/System-Analysis/pull/2) | 81：−4 未见另一位同学留下可见审核 |
+
+#### 第 28 组
+
+| 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
+| --- | --- | --- | --- |
+| 赵禹翔 | [Chrono-Sharon](https://github.com/Chrono-Sharon) | [PR #1](https://github.com/SoftwareGrp28/git-simple/pull/1) | 61：−10 指定路径不符（实际 members/Chrono-Sharno/README.md）；−3 未保留学习笔记标题；−5 分支要求不符（homework/Chrono-Sharno → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求 |
+| 顾翎妤 | [yuuuuoooo](https://github.com/yuuuuoooo) | [PR #2](https://github.com/SoftwareGrp28/git-simple/pull/2) | 85 |
+| 郑亦婷 | [Chuixiyue](https://github.com/Chuixiyue) | [PR #3](https://github.com/SoftwareGrp28/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |
+
+### 待审核 Issue
+
+[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)、[#59](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/59)、[#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)、[#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)

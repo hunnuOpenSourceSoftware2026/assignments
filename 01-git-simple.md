@@ -205,7 +205,7 @@ cat members/alice/README.md
 | 3 | 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 84; 分支要求不符 |
 | 3 | 王栋新 | [yun12345R](https://github.com/yun12345R) | [PR #3](https://github.com/SAD-OpenStudy/chapter3/pull/3) |85 |
 | 3 | 欧建 | [cv123456807](https://github.com/cv123456807) | [PR #8](https://github.com/SAD-OpenStudy/chapter3/pull/8) | 85 |
-| 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 84：分支要求不符|
+| 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 84；分支要求不符|
 | 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 82; 第 4 问未比较 commit 与 push |
 | 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 82; 未回答 commit 与 push 的区别 |
 | 4 | 黄文佐 | [asddffg11](https://github.com/asddffg11) | [PR #1](https://github.com/wzryqidong666/git-team-homework/pull/1) | 85 |
@@ -216,11 +216,11 @@ cat members/alice/README.md
 | 5 | 卢攀 | [xhxmdl](https://github.com/xhxmdl) | [PR #4](https://github.com/applerere/git-simple/pull/4) |84; 分支要求不符 |
 | 5 | 唐羽 | [wudanzhangsanfeng](https://github.com/wudanzhangsanfeng) | [PR #1](https://github.com/applerere/git-simple/pull/1) | 85 |
 | 5 | 杨博文 | [whybw](https://github.com/whybw) | [PR #5](https://github.com/applerere/git-simple/pull/5) | 85 |
-| 6 | 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 82：−3 未保留学习笔记标题 |
-| 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 80：−5 分支要求不符（homework/zj818136-2 → main） |
+| 6 | 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 85 |
+| 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 84; 分支要求不符 |
 | 6 | 刘子喻 | [Liuziyu0714](https://github.com/Liuziyu0714) | [PR #2](https://github.com/astudytissue/git-simple/pull/2) | 85 |
-| 6 | 朱家豪 | [Zhu20060529](https://github.com/Zhu20060529) | [PR #6](https://github.com/astudytissue/git-simple/pull/6) | 82：−3 PR 正文未说明检查本次个人修改的请求 |
-| 7 | 解欣玥 | [LengGuang2678](https://github.com/LengGuang2678) | [PR #1](https://github.com/SAD-OpenLab/01-git-simple/pull/1) | 82：−3 PR 正文仍有他人或示例路径 |
+| 6 | 朱家豪 | [Zhu20060529](https://github.com/Zhu20060529) | [PR #6](https://github.com/astudytissue/git-simple/pull/6) | 85 |
+| 7 | 解欣玥 | [LengGuang2678](https://github.com/LengGuang2678) | [PR #1](https://github.com/SAD-OpenLab/01-git-simple/pull/1) | 84：PR 正文为示例路径 |
 | 7 | 曹洁 | [OdeurCuivre](https://github.com/OdeurCuivre) | [PR #4](https://github.com/SAD-OpenLab/01-git-simple/pull/4) | 85 |
 | 7 | 谌思雨 | [siyu2026](https://github.com/siyu2026) | [PR #2](https://github.com/SAD-OpenLab/01-git-simple/pull/2) | 85 |
 | 7 | 梁誉允 | [pigsy123](https://github.com/pigsy123) | [PR #3](https://github.com/SAD-OpenLab/01-git-simple/pull/3) | 85 |

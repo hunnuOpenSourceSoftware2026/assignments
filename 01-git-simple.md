@@ -208,14 +208,14 @@ cat members/alice/README.md
 | 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 84：分支要求不符|
 | 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 71：−3 未保留学习笔记标题；−8 第 4 问未比较 commit 与 push；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
 | 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 74：−3 未保留学习笔记标题；−8 未回答 commit 与 push 的区别 |
-| 4 | 黄文佐 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
-| 4 | 李佳妮 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
-| 4 | 王铭伟 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |
-| 5 | 王晨 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
-| 5 | 潘雷 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
-| 5 | 卢攀 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
-| 5 | 唐羽 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
-| 5 | 杨博文 |  | [#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)（待审核） |  |
+| 4 | 黄文佐 | [asddffg11](https://github.com/asddffg11) | [PR #1](https://github.com/wzryqidong666/git-team-homework/pull/1) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 4 | 李佳妮 | [13016219633](https://github.com/13016219633) | [PR #3](https://github.com/wzryqidong666/git-team-homework/pull/3) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 4 | 王铭伟 | [wumeiwei](https://github.com/wumeiwei) | [PR #2](https://github.com/wzryqidong666/git-team-homework/pull/2) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 5 | 王晨 | [ChaPro657](https://github.com/ChaPro657) | [PR #2](https://github.com/applerere/git-simple/pull/2) | 82：−3 未保留学习笔记标题 |
+| 5 | 潘雷 | [PL666pl](https://github.com/PL666pl) | [PR #3](https://github.com/applerere/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |
+| 5 | 卢攀 | [xhxmdl](https://github.com/xhxmdl) | [PR #4](https://github.com/applerere/git-simple/pull/4) | 69：−3 未保留学习笔记标题；−5 分支要求不符（homework/xmxhdl → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−5 PR 截至核验仍未合并 |
+| 5 | 唐羽 | [wudanzhangsanfeng](https://github.com/wudanzhangsanfeng) | [PR #1](https://github.com/applerere/git-simple/pull/1) | 82：−3 未保留学习笔记标题 |
+| 5 | 杨博文 | [whybw](https://github.com/whybw) | [PR #5](https://github.com/applerere/git-simple/pull/5) | 85 |
 | 6 | 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 82：−3 未保留学习笔记标题 |
 | 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 80：−5 分支要求不符（homework/zj818136-2 → main） |
 | 6 | 刘子喻 | [Liuziyu0714](https://github.com/Liuziyu0714) | [PR #2](https://github.com/astudytissue/git-simple/pull/2) | 85 |
@@ -309,4 +309,4 @@ cat members/alice/README.md
 
 ### 待审核 Issue
 
-[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)、[#59](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/59)、[#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)、[#142](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/142)
+[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)、[#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)

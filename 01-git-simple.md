@@ -220,13 +220,13 @@ cat members/alice/README.md
 | 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 84; 分支要求不符 |
 | 6 | 刘子喻 | [Liuziyu0714](https://github.com/Liuziyu0714) | [PR #2](https://github.com/astudytissue/git-simple/pull/2) | 85 |
 | 6 | 朱家豪 | [Zhu20060529](https://github.com/Zhu20060529) | [PR #6](https://github.com/astudytissue/git-simple/pull/6) | 85 |
-| 7 | 解欣玥 | [LengGuang2678](https://github.com/LengGuang2678) | [PR #1](https://github.com/SAD-OpenLab/01-git-simple/pull/1) | 84：PR 正文为示例路径 |
+| 7 | 解欣玥 | [LengGuang2678](https://github.com/LengGuang2678) | [PR #1](https://github.com/SAD-OpenLab/01-git-simple/pull/1) | 83：PR 正文为示例路径 |
 | 7 | 曹洁 | [OdeurCuivre](https://github.com/OdeurCuivre) | [PR #4](https://github.com/SAD-OpenLab/01-git-simple/pull/4) | 85 |
 | 7 | 谌思雨 | [siyu2026](https://github.com/siyu2026) | [PR #2](https://github.com/SAD-OpenLab/01-git-simple/pull/2) | 85 |
 | 7 | 梁誉允 | [pigsy123](https://github.com/pigsy123) | [PR #3](https://github.com/SAD-OpenLab/01-git-simple/pull/3) | 85 |
-| 8 | 袁晨昕 | [NXZZYUAN](https://github.com/NXZZYUAN) | [PR #3](https://github.com/sys-analysis-design-team/git-simple/pull/3) | 85 |
-| 8 | 刘嘉 | [orihamaru](https://github.com/orihamaru) | [PR #2](https://github.com/sys-analysis-design-team/git-simple/pull/2) | 80：−2 把 commit 描述为暂时性记录，表述不准确；−3 PR 正文仍有他人或示例路径 |
-| 8 | 罗奕峰 | [nexus610](https://github.com/nexus610) | [PR #1](https://github.com/sys-analysis-design-team/git-simple/pull/1) | 85 |
+| 8 | 袁晨昕 | [NXZZYUAN](https://github.com/NXZZYUAN) | [PR #3](https://github.com/sys-analysis-design-team/git-simple/pull/3) | 84.5; issue信息模糊 |
+| 8 | 刘嘉 | [orihamaru](https://github.com/orihamaru) | [PR #2](https://github.com/sys-analysis-design-team/git-simple/pull/2) | 82.5；issue信息模糊，PR 正文为示例路径 |
+| 8 | 罗奕峰 | [nexus610](https://github.com/nexus610) | [PR #1](https://github.com/sys-analysis-design-team/git-simple/pull/1) | 84.5; issue信息模糊|
 | 9 | 苏可 | [sophiasu051119-glitch](https://github.com/sophiasu051119-glitch) | [PR #1](https://github.com/tri-queens-code-lab/group9-chapter3/pull/1) | 85 |
 | 9 | 胡嘉豪 | [HNNU-OD](https://github.com/HNNU-OD) | [首次 PR #2](https://github.com/tri-queens-code-lab/group9-chapter3/pull/2) / [修订 PR #4](https://github.com/tri-queens-code-lab/group9-chapter3/pull/4) | 85 |
 | 9 | 谭灿英 | [ttt587](https://github.com/ttt587) | [PR #3](https://github.com/tri-queens-code-lab/group9-chapter3/pull/3) | 85 |

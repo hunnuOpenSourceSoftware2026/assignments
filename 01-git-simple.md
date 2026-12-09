@@ -194,9 +194,9 @@ cat members/alice/README.md
 
 | 组号 | 组员姓名 | 平台账号 | 地址：本人 PR / 作业 Issue | 个人分（85） |
 | ---: | --- | --- | --- | --- |
-| 1 | 刘文嘉 |   [heighfever](https://gitee.com/heighfever) | [PR #10](https://gitee.com/pinhaodui/git-simple/pulls/10) |  85 |
-| 1 | 王子端 |   [kilig036](https://gitee.com/kilig036) |  [PR #8](https://gitee.com/pinhaodui/git-simple/pulls/8)| 85|
-| 1 | 刘莹 |   [fireflyyy_lc](https://gitee.com/fireflyyy_lc) |[PR #9](https://gitee.com/pinhaodui/git-simple/pulls/9)  | 85|
+| 1 | 刘文嘉 |   [heighfever](https://gitee.com/heighfever) | [PR #10](https://gitee.com/pinhaodui/git-simple/pulls/10) |  82; 未保留学习笔记标题 |
+| 1 | 王子端 |   [kilig036](https://gitee.com/kilig036) |  [PR #8](https://gitee.com/pinhaodui/git-simple/pulls/8)| 82; 缺少原学习笔记标题|
+| 1 | 刘莹 |   [fireflyyy_lc](https://gitee.com/fireflyyy_lc) |[PR #9](https://gitee.com/pinhaodui/git-simple/pulls/9)  |  82; 缺少原学习笔记标题|
 | 1 | 刘浩霖 |   [humanguest](https://gitee.com/humanguest) |[PR #11](https://gitee.com/pinhaodui/git-simple/pulls/11)  | 85 |
 | 2 | 陈光彩 | [chencai170](https://github.com/chencai170) | [PR #2](https://github.com/chencai11/chapter3/pull/2) | 73：−3 未保留学习笔记标题；−3 PR 正文为空；−2 由 PR 作者本人合并；−4 未见另一位同学留下可见审核 |
 | 2 | 夏添来 | [VersyF](https://github.com/VersyF) | [PR #3](https://github.com/chencai11/chapter3/pull/3) | 57：−10 指定路径不符（实际 members/Versy/README.md）；−3 未保留学习笔记标题；−3 git commit 的答案未交代保存到本地版本库；−5 分支要求不符（homework/Versy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−4 未见另一位同学留下可见审核 |

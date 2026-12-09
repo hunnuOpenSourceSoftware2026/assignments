@@ -198,14 +198,14 @@ cat members/alice/README.md
 | 1 | 王子端 |   [kilig036](https://gitee.com/kilig036) |  [PR #8](https://gitee.com/pinhaodui/git-simple/pulls/8)| 85|
 | 1 | 刘莹 |   [fireflyyy_lc](https://gitee.com/fireflyyy_lc) |[PR #9](https://gitee.com/pinhaodui/git-simple/pulls/9)  |  85|
 | 1 | 刘浩霖 |   [humanguest](https://gitee.com/humanguest) |[PR #11](https://gitee.com/pinhaodui/git-simple/pulls/11)  | 85 |
-| 2 | 陈光彩 | [chencai170](https://github.com/chencai170) | [PR #2](https://github.com/chencai11/chapter3/pull/2) | 85 |
+| 2 | 陈光彩 | [chencai170](https://github.com/chencai170) | [PR #2](https://github.com/chencai11/chapter3/pull/2) | 84;PR 正文为空 |
 | 2 | 夏添来 | [VersyF](https://github.com/VersyF) | [PR #3](https://github.com/chencai11/chapter3/pull/3) | 84;分支要求不符 |
 | 2 | 祝彬涵 | [ak4399-ctrl](https://github.com/ak4399-ctrl) | [PR #4](https://github.com/chencai11/chapter3/pull/4) | 85 |
-| 3 | 廖博涵 | [Ottor1](https://github.com/Ottor1) | [PR #1](https://github.com/SAD-OpenStudy/chapter3/pull/1) | 82：−3 未保留学习笔记标题 |
-| 3 | 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 74：−5 分支要求不符（homework/Daniel → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−3 PR 正文未说明检查本次个人修改的请求 |
-| 3 | 王栋新 | [yun12345R](https://github.com/yun12345R) | [PR #3](https://github.com/SAD-OpenStudy/chapter3/pull/3) | 82：−3 未保留学习笔记标题 |
-| 3 | 欧建 | [cv123456807](https://github.com/cv123456807) | [PR #8](https://github.com/SAD-OpenStudy/chapter3/pull/8) | 82：−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
-| 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 77：−5 分支要求不符（homework/yuquan → main，源仓库非本组仓库）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 3 | 廖博涵 | [Ottor1](https://github.com/Ottor1) | [PR #1](https://github.com/SAD-OpenStudy/chapter3/pull/1) | 85 |
+| 3 | 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 83：分支要求不符， PR 正文未说明检查本次个人修改的请求 |
+| 3 | 王栋新 | [yun12345R](https://github.com/yun12345R) | [PR #3](https://github.com/SAD-OpenStudy/chapter3/pull/3) |85 |
+| 3 | 欧建 | [cv123456807](https://github.com/cv123456807) | [PR #8](https://github.com/SAD-OpenStudy/chapter3/pull/8) | 85 |
+| 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 84：分支要求不符|
 | 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 71：−3 未保留学习笔记标题；−8 第 4 问未比较 commit 与 push；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
 | 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 74：−3 未保留学习笔记标题；−8 未回答 commit 与 push 的区别 |
 | 4 | 黄文佐 |  | [#50](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/50)（待审核） |  |

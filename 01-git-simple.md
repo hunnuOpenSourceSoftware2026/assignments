@@ -224,9 +224,9 @@ cat members/alice/README.md
 | 7 | 曹洁 | [OdeurCuivre](https://github.com/OdeurCuivre) | [PR #4](https://github.com/SAD-OpenLab/01-git-simple/pull/4) | 85 |
 | 7 | 谌思雨 | [siyu2026](https://github.com/siyu2026) | [PR #2](https://github.com/SAD-OpenLab/01-git-simple/pull/2) | 85 |
 | 7 | 梁誉允 | [pigsy123](https://github.com/pigsy123) | [PR #3](https://github.com/SAD-OpenLab/01-git-simple/pull/3) | 85 |
-| 8 | 袁晨昕 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
-| 8 | 刘嘉 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
-| 8 | 罗奕峰 |  | [#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)（待审核） |  |
+| 8 | 袁晨昕 | [NXZZYUAN](https://github.com/NXZZYUAN) | [PR #3](https://github.com/sys-analysis-design-team/git-simple/pull/3) | 85 |
+| 8 | 刘嘉 | [orihamaru](https://github.com/orihamaru) | [PR #2](https://github.com/sys-analysis-design-team/git-simple/pull/2) | 80：−2 把 commit 描述为暂时性记录，表述不准确；−3 PR 正文仍有他人或示例路径 |
+| 8 | 罗奕峰 | [nexus610](https://github.com/nexus610) | [PR #1](https://github.com/sys-analysis-design-team/git-simple/pull/1) | 85 |
 | 9 | 苏可 | [sophiasu051119-glitch](https://github.com/sophiasu051119-glitch) | [PR #1](https://github.com/tri-queens-code-lab/group9-chapter3/pull/1) | 85 |
 | 9 | 胡嘉豪 | [HNNU-OD](https://github.com/HNNU-OD) | [首次 PR #2](https://github.com/tri-queens-code-lab/group9-chapter3/pull/2) / [修订 PR #4](https://github.com/tri-queens-code-lab/group9-chapter3/pull/4) | 85 |
 | 9 | 谭灿英 | [ttt587](https://github.com/ttt587) | [PR #3](https://github.com/tri-queens-code-lab/group9-chapter3/pull/3) | 85 |
@@ -309,4 +309,4 @@ cat members/alice/README.md
 
 ### 待审核 Issue
 
-[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)、[#60](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/60)
+[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)

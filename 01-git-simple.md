@@ -234,19 +234,19 @@ cat members/alice/README.md
 | 10 | 陈励 | [15873669723](https://github.com/15873669723) | [PR #2](https://github.com/aaa-course-project/git-simple/pull/2) | 85 |
 | 10 | 曾志强 | [Alice-Lynn](https://github.com/Alice-Lynn) | [PR #3](https://github.com/aaa-course-project/git-simple/pull/3) | 85 |
 | 10 | 杨斯惠 | [Yes-ysh](https://github.com/Yes-ysh) | [PR #4](https://github.com/aaa-course-project/git-simple/pull/4) | 85 |
-| 10 | 刘畅 | [0apollo1misssion](https://github.com/0apollo1misssion) | [PR #5](https://github.com/aaa-course-project/git-simple/pull/5) | 82：−3 未保留学习笔记标题 |
+| 10 | 刘畅 | [0apollo1misssion](https://github.com/0apollo1misssion) | [PR #5](https://github.com/aaa-course-project/git-simple/pull/5) | 85 |
 | 11 | 魏美城 | [macy1124](https://github.com/macy1124) | [PR #3](https://github.com/Systemteam-alwayswin/git-simple/pull/3) | 85 |
-| 11 | 周恬恬 | [zhoutiantian616](https://github.com/zhoutiantian616) | [PR #2](https://github.com/Systemteam-alwayswin/git-simple/pull/2) | 82：−3 PR 正文未说明检查本次个人修改的请求 |
-| 11 | 王婧 | [keyser66](https://github.com/keyser66) | [PR #1](https://github.com/Systemteam-alwayswin/git-simple/pull/1) | 77：−5 分支要求不符（homework/keyser → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
-| 11 | 魏铃峂霏 | [4everik](https://github.com/4everik) | [PR #4](https://github.com/Systemteam-alwayswin/git-simple/pull/4) | 74：−3 未保留学习笔记标题；−5 分支要求不符（homework/WLTF → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 11 | 周恬恬 | [zhoutiantian616](https://github.com/zhoutiantian616) | [PR #2](https://github.com/Systemteam-alwayswin/git-simple/pull/2) | 85 |
+| 11 | 王婧 | [keyser66](https://github.com/keyser66) | [PR #1](https://github.com/Systemteam-alwayswin/git-simple/pull/1) | 85 |
+| 11 | 魏铃峂霏 | [4everik](https://github.com/4everik) | [PR #4](https://github.com/Systemteam-alwayswin/git-simple/pull/4) | 85 |
 | 12 | 杨欣华 | [faw-k123](https://github.com/faw-k123) | [PR #8](https://github.com/softh-dev/group-chapter3/pull/8) | 85 |
 | 12 | 钟萱 | [zx-123470](https://github.com/zx-123470) | [PR #1](https://github.com/softh-dev/group-chapter3/pull/1) | 85 |
 | 12 | 于傲然 | [pupycyper](https://github.com/pupycyper) | [PR #5](https://github.com/softh-dev/group-chapter3/pull/5) | 85 |
-| 13 | 肖璟媛 | [lazzy123456](https://github.com/lazzy123456) | [PR #2](https://github.com/Wolf-F4/group13-chapter3/pull/2) | 77：−5 分支要求不符（homework/lazzy → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
+| 13 | 肖璟媛 | [lazzy123456](https://github.com/lazzy123456) | [PR #2](https://github.com/Wolf-F4/group13-chapter3/pull/2) | 85|
 | 13 | 国梓濛 | [sakgratama-collab](https://github.com/sakgratama-collab) | [PR #3](https://github.com/Wolf-F4/group13-chapter3/pull/3) | 85 |
-| 13 | 曾紫婷 | [zinnia1214](https://github.com/zinnia1214) | [PR #1](https://github.com/Wolf-F4/group13-chapter3/pull/1) | 74：−3 未保留学习笔记标题；−5 分支要求不符（homework/Zinnia → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
-| 13 | 曹紫欣 | [czx666859](https://github.com/czx666859) | [PR #4](https://github.com/Wolf-F4/group13-chapter3/pull/4) | 79：−3 未保留学习笔记标题；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
-| 14 | 李韵怡 | [7uuu-uuu](https://github.com/7uuu-uuu) | [PR #2](https://github.com/open-source-slackers/git-simple/pull/2) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 13 | 曾紫婷 | [zinnia1214](https://github.com/zinnia1214) | [PR #1](https://github.com/Wolf-F4/group13-chapter3/pull/1) |85 |
+| 13 | 曹紫欣 | [czx666859](https://github.com/czx666859) | [PR #4](https://github.com/Wolf-F4/group13-chapter3/pull/4) | 85 |
+| 14 | 李韵怡 | [7uuu-uuu](https://github.com/7uuu-uuu) | [PR #2](https://github.com/open-source-slackers/git-simple/pull/2) |85 |
 | 14 | 奉静怡 | [jyer910](https://github.com/jyer910) | [PR #1](https://github.com/open-source-slackers/git-simple/pull/1) | 85 |
 | 14 | 谷凤頔 |  | [#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)（待审核） |  |
 | 14 | 占航溢 |  | [#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)（待审核） |  |

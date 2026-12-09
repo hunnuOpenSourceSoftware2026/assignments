@@ -234,7 +234,7 @@ cat members/alice/README.md
 | 10 | 陈励 | [15873669723](https://github.com/15873669723) | [PR #2](https://github.com/aaa-course-project/git-simple/pull/2) | 85 |
 | 10 | 曾志强 | [Alice-Lynn](https://github.com/Alice-Lynn) | [PR #3](https://github.com/aaa-course-project/git-simple/pull/3) | 85 |
 | 10 | 杨斯惠 | [Yes-ysh](https://github.com/Yes-ysh) | [PR #4](https://github.com/aaa-course-project/git-simple/pull/4) | 85 |
-| 10 | 刘畅 |  | [#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)（待审核） |  |
+| 10 | 刘畅 | [0apollo1misssion](https://github.com/0apollo1misssion) | [PR #5](https://github.com/aaa-course-project/git-simple/pull/5) | 82：−3 未保留学习笔记标题 |
 | 11 | 魏美城 | [macy1124](https://github.com/macy1124) | [PR #3](https://github.com/Systemteam-alwayswin/git-simple/pull/3) | 85 |
 | 11 | 周恬恬 | [zhoutiantian616](https://github.com/zhoutiantian616) | [PR #2](https://github.com/Systemteam-alwayswin/git-simple/pull/2) | 82：−3 PR 正文未说明检查本次个人修改的请求 |
 | 11 | 王婧 | [keyser66](https://github.com/keyser66) | [PR #1](https://github.com/Systemteam-alwayswin/git-simple/pull/1) | 77：−5 分支要求不符（homework/keyser → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
@@ -309,4 +309,4 @@ cat members/alice/README.md
 
 ### 待审核 Issue
 
-[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)、[#57](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/57)
+[#16](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/16)、[#46](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/46)、[#49](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/49)

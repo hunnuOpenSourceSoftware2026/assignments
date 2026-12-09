@@ -202,15 +202,15 @@ cat members/alice/README.md
 | 2 | 夏添来 | [VersyF](https://github.com/VersyF) | [PR #3](https://github.com/chencai11/chapter3/pull/3) | 84;分支要求不符 |
 | 2 | 祝彬涵 | [ak4399-ctrl](https://github.com/ak4399-ctrl) | [PR #4](https://github.com/chencai11/chapter3/pull/4) | 85 |
 | 3 | 廖博涵 | [Ottor1](https://github.com/Ottor1) | [PR #1](https://github.com/SAD-OpenStudy/chapter3/pull/1) | 85 |
-| 3 | 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 83：分支要求不符， PR 正文未说明检查本次个人修改的请求 |
+| 3 | 陈智杰 | [czj-daniel-knox](https://github.com/czj-daniel-knox) | [PR #2](https://github.com/SAD-OpenStudy/chapter3/pull/2) | 84; 分支要求不符 |
 | 3 | 王栋新 | [yun12345R](https://github.com/yun12345R) | [PR #3](https://github.com/SAD-OpenStudy/chapter3/pull/3) |85 |
 | 3 | 欧建 | [cv123456807](https://github.com/cv123456807) | [PR #8](https://github.com/SAD-OpenStudy/chapter3/pull/8) | 85 |
 | 3 | 喻权 | [yuquan66611](https://github.com/yuquan66611) | [PR #9](https://github.com/SAD-OpenStudy/chapter3/pull/9) | 84：分支要求不符|
-| 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 71：−3 未保留学习笔记标题；−8 第 4 问未比较 commit 与 push；−3 PR 标题未用本人登录名或未标明本次 Git 实验 |
-| 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 74：−3 未保留学习笔记标题；−8 未回答 commit 与 push 的区别 |
-| 4 | 黄文佐 | [asddffg11](https://github.com/asddffg11) | [PR #1](https://github.com/wzryqidong666/git-team-homework/pull/1) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
-| 4 | 李佳妮 | [13016219633](https://github.com/13016219633) | [PR #3](https://github.com/wzryqidong666/git-team-homework/pull/3) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
-| 4 | 王铭伟 | [wumeiwei](https://github.com/wumeiwei) | [PR #2](https://github.com/wzryqidong666/git-team-homework/pull/2) | 79：−3 未保留学习笔记标题；−3 PR 正文未说明检查本次个人修改的请求 |
+| 4 | 许俊 | [Juliet977](https://github.com/Juliet977) | [PR #4](https://github.com/wzryqidong666/git-team-homework/pull/4) | 82; 第 4 问未比较 commit 与 push |
+| 4 | 李知润 | [lzr-xsy](https://github.com/lzr-xsy) | [PR #5](https://github.com/wzryqidong666/git-team-homework/pull/5) | 82; 未回答 commit 与 push 的区别 |
+| 4 | 黄文佐 | [asddffg11](https://github.com/asddffg11) | [PR #1](https://github.com/wzryqidong666/git-team-homework/pull/1) | 85 |
+| 4 | 李佳妮 | [13016219633](https://github.com/13016219633) | [PR #3](https://github.com/wzryqidong666/git-team-homework/pull/3) | 85 |
+| 4 | 王铭伟 | [wumeiwei](https://github.com/wumeiwei) | [PR #2](https://github.com/wzryqidong666/git-team-homework/pull/2) | 85|
 | 5 | 王晨 | [ChaPro657](https://github.com/ChaPro657) | [PR #2](https://github.com/applerere/git-simple/pull/2) | 82：−3 未保留学习笔记标题 |
 | 5 | 潘雷 | [PL666pl](https://github.com/PL666pl) | [PR #3](https://github.com/applerere/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |
 | 5 | 卢攀 | [xhxmdl](https://github.com/xhxmdl) | [PR #4](https://github.com/applerere/git-simple/pull/4) | 69：−3 未保留学习笔记标题；−5 分支要求不符（homework/xmxhdl → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−5 PR 截至核验仍未合并 |

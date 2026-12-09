@@ -211,10 +211,10 @@ cat members/alice/README.md
 | 4 | 黄文佐 | [asddffg11](https://github.com/asddffg11) | [PR #1](https://github.com/wzryqidong666/git-team-homework/pull/1) | 85 |
 | 4 | 李佳妮 | [13016219633](https://github.com/13016219633) | [PR #3](https://github.com/wzryqidong666/git-team-homework/pull/3) | 85 |
 | 4 | 王铭伟 | [wumeiwei](https://github.com/wumeiwei) | [PR #2](https://github.com/wzryqidong666/git-team-homework/pull/2) | 85|
-| 5 | 王晨 | [ChaPro657](https://github.com/ChaPro657) | [PR #2](https://github.com/applerere/git-simple/pull/2) | 82：−3 未保留学习笔记标题 |
-| 5 | 潘雷 | [PL666pl](https://github.com/PL666pl) | [PR #3](https://github.com/applerere/git-simple/pull/3) | 82：−3 未保留学习笔记标题 |
-| 5 | 卢攀 | [xhxmdl](https://github.com/xhxmdl) | [PR #4](https://github.com/applerere/git-simple/pull/4) | 69：−3 未保留学习笔记标题；−5 分支要求不符（homework/xmxhdl → main）；−3 PR 标题未用本人登录名或未标明本次 Git 实验；−5 PR 截至核验仍未合并 |
-| 5 | 唐羽 | [wudanzhangsanfeng](https://github.com/wudanzhangsanfeng) | [PR #1](https://github.com/applerere/git-simple/pull/1) | 82：−3 未保留学习笔记标题 |
+| 5 | 王晨 | [ChaPro657](https://github.com/ChaPro657) | [PR #2](https://github.com/applerere/git-simple/pull/2) | 85|
+| 5 | 潘雷 | [PL666pl](https://github.com/PL666pl) | [PR #3](https://github.com/applerere/git-simple/pull/3) | 85 |
+| 5 | 卢攀 | [xhxmdl](https://github.com/xhxmdl) | [PR #4](https://github.com/applerere/git-simple/pull/4) |84; 分支要求不符 |
+| 5 | 唐羽 | [wudanzhangsanfeng](https://github.com/wudanzhangsanfeng) | [PR #1](https://github.com/applerere/git-simple/pull/1) | 85 |
 | 5 | 杨博文 | [whybw](https://github.com/whybw) | [PR #5](https://github.com/applerere/git-simple/pull/5) | 85 |
 | 6 | 杜勇毅 | [maplen1ght](https://github.com/maplen1ght) | [PR #4](https://github.com/astudytissue/git-simple/pull/4) | 82：−3 未保留学习笔记标题 |
 | 6 | 周家浩 | [zj818136](https://github.com/zj818136) | [PR #5](https://github.com/astudytissue/git-simple/pull/5) | 80：−5 分支要求不符（homework/zj818136-2 → main） |
